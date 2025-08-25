@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+</head>
+<style>
+    .input-el {
+        margin: 8px;
+        border: solid black 1px;
+        border-radius: 30px;
+        padding: 20px;
+        width: 400px;
+    }
+
+    input {
+        width: 350px;
+    }
+
+    button {
+        width: 100px;
+        margin-top: 4px;
+    }
+
+    .nav {
+        display: flex;
+        gap: 1.5rem;
+    }
+</style>
+<h3 class="nav">
+    <a href="./index.html">Home </a>
+    <a href="./education.html">Education</a>
+    <a href="./workingexperiences.html">Working Experiences</a>
+    <a href="./contactme.html">Contact me</a>
+</h3>
+<hr>
+<h1>Contact Me</h1>
+<h3>Please enter your Informations</h3>
+
+<form action="">
+    <div class="input-el">
+        <label for="gender">Gender : </label>
+        <br>
+        <select name="gender" id="gender">
+            <option disabled selected>Please Select</option>
+            <option value="He/Him">He/Him</option>
+            <option value="She/Her">She/Her</option>
+            <option value="They/Them">They/Them</option>
+        </select>
+        <br>
+
+        <label for="name">Name :</label>
+        <br>
+        <input type="text" id="name">
+        <br>
+
+        <label for="lastname">Last Name :</label>
+        <br>
+        <input type="text" id="lastname">
+        <br>
+
+        <label for="email">Email :</label>
+        <br>
+        <input type="email" id="email">
+        <br>
+
+
+        <label for="message">Your Mesaage :</label>
+        <br>
+        <textarea id="message" rows="20" cols="41"></textarea>
+        <br>
+        <button type="reset" value="reset">Reset</button>
+        <br>
+        <button type="submit" value="submit">Submit</button>
+    </div>
+</form>
+
+</body>
+
+</html>
